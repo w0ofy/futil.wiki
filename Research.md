@@ -26,3 +26,4 @@ Here's a list of libraries that have already been created and are well-maintaine
 ### Typescript Helpers
 - [type-fest](https://github.com/sindresorhus/type-fest)
 - [ts-toolbelt](https://github.com/millsp/ts-toolbelt)
+- [utility-types](https://github.com/piotrwitek/utility-types)
