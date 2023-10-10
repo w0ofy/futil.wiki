@@ -13,7 +13,16 @@ Here's a list of libraries that have already been created and are well-maintaine
 3. when we can reuse: **what might we bundle up to make frontend dev lives more?**
 
 
+### General
+- [lodash](https://github.com/lodash/lodash) (but *of course*)
+
+### Merging
 - [merge-anything](https://github.com/mesqueeb/merge-anything)
 - [deepmerge](https://github.com/TehShrike/deepmerge)
+
+### React
 - [usehooks-ts](https://github.com/juliencrn/usehooks-ts)
-- [lodash](https://github.com/lodash/lodash) (but *of course*)
+
+### Typescript Helpers
+- [type-fest](https://github.com/sindresorhus/type-fest)
+- [ts-toolbelt](https://github.com/millsp/ts-toolbelt)
