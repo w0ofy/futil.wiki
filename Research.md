@@ -23,7 +23,17 @@ Here's a list of libraries that have already been created and are well-maintaine
 ### React
 - [usehooks-ts](https://github.com/juliencrn/usehooks-ts)
 
-### Typescript Helpers
+### Type Helpers
 - [type-fest](https://github.com/sindresorhus/type-fest)
 - [ts-toolbelt](https://github.com/millsp/ts-toolbelt)
 - [utility-types](https://github.com/piotrwitek/utility-types)
+
+### Typescript helpers
+- [tiny-invariant](https://github.com/alexreardon/tiny-invariant)
+
+### nodejs x typescript
+- [tsx](https://github.com/esbuild-kit/tsx)
+
+### Schema / Validation
+- [zod](https://github.com/colinhacks/zod) (strong ts library)
+- [yup](https://github.com/jquense/yup)
