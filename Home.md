@@ -1,1 +1,3 @@
-Welcome to the frontend-utils wiki! Here's a series of wikis to help us develop the `@futil` library, together!
+Welcome to the frontend-utils wiki!
+
+Sift through the wiki pages to help keep us going and develop the `@futil` library, together!
