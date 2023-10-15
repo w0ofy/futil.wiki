@@ -20,6 +20,9 @@ Here's a list of libraries that have already been created and are well-maintaine
 - [merge-anything](https://github.com/mesqueeb/merge-anything)
 - [deepmerge](https://github.com/TehShrike/deepmerge)
 
+### Defaults
+- [default-composer](https://github.com/aralroca/default-composer)
+
 ### React
 - [usehooks-ts](https://github.com/juliencrn/usehooks-ts)
 
